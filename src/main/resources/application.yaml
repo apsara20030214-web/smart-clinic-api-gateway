@@ -3,9 +3,8 @@ spring:
     name: api-gateway
 
   config:
-#    fail-fast
-    import: "configserver:"
+    import: "optional:configserver:"
 
   cloud:
     config:
-      uri: http://localhost:9000
+      uri: ${CONFIG_SERVER_URIS}
